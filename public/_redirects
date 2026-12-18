@@ -1,0 +1,4 @@
+# jadeproperties.net runs out on 2027-01-07. Every page goes to the same address on the new site,
+# which has a landing place for each one (jadepropertybuyers-site, build.mjs). 302 and not 301, so
+# removing this file brings the old site straight back.
+/* https://jadepropertybuyers.com/:splat 302
